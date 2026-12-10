@@ -1,6 +1,6 @@
 {
   "name": "dotfile",
-  "version": "2026.12.101052",
+  "version": "2026.12.101536",
   "description": "Work on your Dotfile KYC and KYB workspace from your assistant: brief cases and their history, audit screening, identity verification and documents, follow time to decision and explain your configuration.",
   "author": {
     "name": "Dotfile",
@@ -39,10 +39,10 @@
       "Which check types hold the most checks pending review?"
     ],
     "brandColor": "#20804C",
-    "composerIcon": "./.claude-plugin/icon.png",
-    "composerIconDark": "./.claude-plugin/icon.png",
-    "logo": "./.claude-plugin/icon.png",
-    "logoDark": "./.claude-plugin/icon.png"
+    "composerIcon": "./.claude-plugin/icon.svg",
+    "composerIconDark": "./.claude-plugin/icon.svg",
+    "logo": "./.claude-plugin/icon.svg",
+    "logoDark": "./.claude-plugin/icon.svg"
   },
   "extensions": {
     "com.openai": {
