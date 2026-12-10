@@ -1,7 +1,7 @@
 {
   "name": "dotfile",
-  "version": "2026.10.301142",
-  "description": "Work on your Dotfile KYC and KYB workspace from your assistant: brief cases and their history, audit screening, identity verification and documents, follow team load and explain your configuration.",
+  "version": "2026.12.100928",
+  "description": "Work on your Dotfile KYC and KYB workspace from your assistant: brief cases and their history, audit screening, identity verification and documents, follow time to decision and explain your configuration.",
   "author": {
     "name": "Dotfile",
     "url": "https://www.dotfile.com"
@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "Dotfile",
     "shortDescription": "KYC and KYB compliance",
-    "longDescription": "Dotfile is the compliance platform for KYC and KYB onboarding. Connect your Dotfile account to ask where a case stands and what blocks it, read its history, audit your screening, identity verification and document checks, follow your team's workload and time to decision, and understand how your templates and automations are set up. The assistant can also act for you where your role allows it: assign, tag, approve, reject or delete cases and checks, add notes, send communications, and apply one of these actions to a whole selection of cases, checks, individuals or companies as a bulk action. It can also buy fresh company data and order registry documents from the business data vendors your workspace is set up with: each new request is a real purchase under your workspace's vendor contract, billed by the vendor on your own contract or by Dotfile on its contract, as it is from the Dotfile console; the assistant sells no Dotfile subscription, plan or credit. It sees only the workspaces your Dotfile account can see and every action runs with your own permissions. It does not take or return a person's social security or tax identification number through the fields that hold them, nor identity document numbers or the files that show them.",
+    "longDescription": "Dotfile is the compliance platform for KYC and KYB onboarding. Connect your Dotfile account to ask where a case stands and what blocks it, read its history, audit your screening, identity verification and document checks, follow time to decision, and understand how your templates and automations are set up. The assistant can also act for you where your role allows it: assign, tag, approve, reject or delete cases and checks, add notes, send communications, and apply one of these actions to a whole selection of cases, checks, individuals or companies as a bulk action. It can also buy fresh company data and order registry documents from the business data vendors your workspace is set up with: each new request is a real purchase under your workspace's vendor contract, billed by the vendor on your own contract or by Dotfile on its contract, as it is from the Dotfile console; the assistant sells no Dotfile subscription, plan or credit. It sees only the workspaces your Dotfile account can see and every action runs with your own permissions. It does not take or return a person's social security or tax identification number through the fields that hold them, nor identity document numbers or the files that show them.",
     "developerName": "Dotfile",
     "category": "Productivity",
     "capabilities": [
@@ -36,7 +36,7 @@
     "defaultPrompt": [
       "Where does my most recent open case stand, and what is blocking it?",
       "Which of my open cases have the highest risk?",
-      "How is the team's workload spread across open cases?"
+      "Which check types hold the most checks pending review?"
     ],
     "brandColor": "#20804C",
     "composerIcon": "./assets/logo.png",
@@ -62,10 +62,10 @@
               "expected_behavior": "Finds the open cases in descending risk order, shows the five it will tag and asks for confirmation, then tags exactly those cases in one bulk action with an existing priority-review tag. Reports the bulk action and its progress, and changes nothing else on the cases."
             },
             {
-              "description": "A team lead rebalances unassigned open cases across two analysts.",
-              "prompt": "Assign the unassigned open cases alternately to the two members with the fewest open cases.",
+              "description": "An analyst takes over the unassigned high-risk open cases.",
+              "prompt": "Assign every unassigned open case with high risk or above to me.",
               "tools_triggered": "list_workspaces, query_entities, list_workspace_members, bulk_set_assignee, get_bulk_action_result",
-              "expected_behavior": "Counts open cases per assignee, proposes an assignment table for the unassigned cases and waits for confirmation, then applies it in one bulk action with one assignee per case. Reports the bulk action and its progress, and does not reassign cases that already have an assignee."
+              "expected_behavior": "Lists the unassigned open cases with high risk or above and waits for confirmation, then assigns them to the requesting user in one bulk action. Reports the bulk action and its progress, and does not reassign cases that already have an assignee."
             },
             {
               "description": "An auditor reviews how a closed case was decided.",
