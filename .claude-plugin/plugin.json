@@ -1,6 +1,6 @@
 {
   "name": "dotfile",
-  "version": "2026.12.100928",
+  "version": "2026.12.101052",
   "description": "Work on your Dotfile KYC and KYB workspace from your assistant: brief cases and their history, audit screening, identity verification and documents, follow time to decision and explain your configuration.",
   "author": {
     "name": "Dotfile",
@@ -16,7 +16,7 @@
     "aml",
     "onboarding"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.dotfile.com/docs/mcp-connector",
   "supportUrl": "https://docs.dotfile.com/docs/introduction",
   "privacyPolicyUrl": "https://www.dotfile.com/privacy",
