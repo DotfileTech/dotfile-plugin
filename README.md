@@ -32,11 +32,6 @@ Dotfile logs each tool call on its side: the tool, its arguments and its result.
 
 How Dotfile handles personal data is described in the [privacy policy](https://www.dotfile.com/privacy) and the [terms of service](https://www.dotfile.com/terms).
 
-## Contents
-
-- `.mcp.json`: the Dotfile connector.
-- `skills/`: one folder per skill.
-
 ## Support
 
 Write to [support@dotfile.com](mailto:support@dotfile.com).
