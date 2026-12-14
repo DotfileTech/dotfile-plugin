@@ -2,12 +2,7 @@
 
 Dotfile is the compliance platform for KYC and KYB onboarding. This plugin connects your assistant to your Dotfile workspace and adds skills that teach it how to work there: brief a case and what blocks it, read its history, audit screening, identity verification and documents, follow time to decision, and explain how your templates and automations are set up.
 
-## Install
-
-```sh
-claude plugin marketplace add DotfileTech/dotfile-plugin
-claude plugin install dotfile@dotfile
-```
+## Getting started
 
 The connector signs you in to Dotfile the first time a tool runs. It needs a Dotfile account.
 
