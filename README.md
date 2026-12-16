@@ -10,7 +10,17 @@ The connector signs you in to Dotfile the first time a tool runs. It needs a Dot
 
 The plugin runs no code on your machine. Every tool call goes to the Dotfile connector at `https://mcp.dotfile.com/mcp`, and nowhere else.
 
-The connector acts with your own Dotfile permissions and only sees the workspaces your account can see. Where your role allows it, its tools read and change your data: they can approve, reject or delete cases and checks, send communications to your customers, and apply one of these actions to a whole selection as a bulk action, through one tool per action.
+The connector acts with your own Dotfile permissions and only sees the workspaces your account can see. Where your role allows it, its tools read and change your data, through one tool per action:
+
+- **Send:** send communications to your customers.
+- **Publish:** publish client portals and risk engines, and turn routines, client portals and risk engines on or off, which changes your live onboarding.
+- **Delete:** delete cases, checks, notes and comments, tags, templates and their rules, assignment rules, client portal steps and fields, custom properties and their groups, and custom roles, and archive a risk engine for good.
+- **Pay:** buy company data and order registry documents, as described below.
+- **Change access:** create, edit or delete custom roles, which decide what your members can see and do, and change your workspace settings.
+
+They can also assign, tag, approve, reject, close or reopen cases, and apply one of these actions to a whole selection as a bulk action.
+
+Tools that manage members and the workspace itself (inviting, suspending or moving members, transferring ownership, resetting a user's two-factor authentication or changing their email, setting the plan, feature flags and API access) are offered only to Dotfile staff, never to customer accounts.
 
 Two tools buy from the business data vendors your workspace is set up with: fresh company data, and registry documents. Each new request is a real purchase from the vendor, under the vendor contract your workspace uses, and counts toward your plan's limits, as the same request from the Dotfile console does. On your own vendor contract the vendor bills you; on Dotfile's, Dotfile bills the usage, except on trial and internal workspaces. Buying company data twice is a second purchase; ordering a document that was already ordered reuses that order unless it failed. A document's price tier is set when the order is placed and is usually the one listed beforehand. The assistant does not sell Dotfile subscriptions, plans or credits, and opens no checkout.
 
